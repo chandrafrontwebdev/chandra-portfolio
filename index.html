@@ -1,129 +1,15 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Muhammad Chandra Maulana | Portfolio</title>
-    <!-- ntar styling global masukin ke style.css aja biar ga numpuk -->
-    <link rel="stylesheet" href="style.css">
-    <!-- panggil fontawesome buat icon sosmed + tech stack -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>chandra.exe — portfolio</title>
+<meta name="description" content="Muhammad Chandra Maulana — web developer & clip editor. PHP, MySQL, React, and short-form video.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=VT323&display=swap" rel="stylesheet">
 </head>
 <body>
-
-    <header>
-        <nav>
-            <div class="logo">Chandra.dev</div>
-            <div class="menu-toggle" id="mobile-menu">
-                <i class="fas fa-bars"></i>
-            </div>
-            <ul>
-                <li><a href="#hero">Home</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
-        <section id="hero">
-            <div class="hero-content">
-                <h1>Muhammad Chandra Maulana</h1>
-                <h2>Frontend Web Developer | Membangun Antarmuka Responsif & Solusi Web Interaktif</h2>
-                <p>Mahasiswa Teknologi Informasi di Universitas Bina Sarana Informatika yang fokus pada Web Development dan pemecahan masalah lewat kode.</p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">Lihat Proyek Saya</a>
-                    <!-- TODO: taro file PDF CV lu di folder root, terus pautin namanya kesini -->
-                    <a href="#" class="btn btn-secondary">Unduh CV</a>
-                </div>
-            </div>
-        </section>
-
-        <section id="skills">
-            <h2>Tech Stack & Tools</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3>Frontend</h3>
-                    <ul>
-                        <li><i class="fab fa-html5"></i> HTML5</li>
-                        <li><i class="fab fa-css3-alt"></i> CSS3</li>
-                        <li><i class="fab fa-js-square"></i> JavaScript (ES6)</li>
-                        <li><i class="fab fa-bootstrap"></i> Bootstrap</li>
-                    </ul>
-                </div>
-                <div class="skill-category">
-                    <h3>Backend & Tools</h3>
-                    <ul>
-                        <li><i class="fab fa-python"></i> Python</li>
-                        <li><i class="fas fa-fire"></i> Firebase</li>
-                        <li><i class="fab fa-git-alt"></i> Git & GitHub</li>
-                        <li><i class="fas fa-code"></i> VS Code</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects">
-            <h2>Featured Projects</h2>
-            <div class="projects-container">
-                
-                <article class="project-card">
-                    <div class="project-info">
-                        <h3>TalkwMe</h3>
-                        <p class="project-tech">Firebase | ZEGOCLOUD | OneSignal</p>
-                        <p>Aplikasi komunikasi dengan integrasi backend Firebase untuk autentikasi, fitur real-time communication menggunakan ZEGOCLOUD SDK, serta sistem push notification via OneSignal.</p>
-                        <div class="project-links">
-                            <!-- TODO: isi link kalau apk/web-nya udah di-deploy live -->
-                            <a href="#" class="btn-link">Live Demo</a>
-                            <a href="https://github.com/nattisntperfect" target="_blank" class="btn-link">GitHub</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-info">
-                        <h3>AwasScam!</h3>
-                        <p class="project-tech">HTML5 | CSS3 | JavaScript</p>
-                        <p>Platform web berbasis edukasi interaktif yang dirancang untuk meningkatkan literasi digital dan kesadaran masyarakat terhadap ancaman penipuan online menggunakan manipulasi DOM JavaScript.</p>
-                        <div class="project-links">
-                            <a href="#" class="btn-link">Live Demo</a>
-                            <a href="https://github.com/nattisntperfect" target="_blank" class="btn-link">GitHub</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-info">
-                        <h3>GaTahu E-Commerce</h3>
-                        <p class="project-tech">HTML5 | CSS3 | JavaScript Vanilla</p>
-                        <p>Landing page penjualan produk kuliner responsif yang mengintegrasikan sistem pemesanan otomatis via WhatsApp URL API dan antarmuka pembayaran digital berbasis QRIS.</p>
-                        <div class="project-links">
-                            <a href="https://nattisntperfect.github.io/portfolio.chandra.frontwebdev/" target="_blank" class="btn-link">Live Demo</a>
-                            <a href="https://github.com/nattisntperfect" target="_blank" class="btn-link">GitHub</a>
-                        </div>
-                    </div>
-                </article>
-
-            </div>
-        </section>
-
-        <section id="contact">
-            <h2>Mari Terhubung</h2>
-            <p>Saya selalu terbuka untuk kesempatan magang, freelance, atau kolaborasi pengembangan proyek web.</p>
-            <div class="contact-links">
-                <a href="mailto:Chandra.frontwebdev@gmail.com"><i class="fas fa-envelope"></i> Email</a>
-                <a href="https://www.linkedin.com/in/muhammad-chandra-maulana-a986a1376/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
-                <a href="https://github.com/nattisntperfect" target="_blank"><i class="fab fa-github"></i> GitHub</a>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <p>&copy; 2026 Muhammad Chandra Maulana. All rights reserved.</p>
-    </footer>
-
-    <script src="script.js"></script>
-
+<div id="root"></div>
+<script type="module" src="/src/main.jsx"></script>
 </body>
 </html>
