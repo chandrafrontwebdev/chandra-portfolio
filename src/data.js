@@ -19,7 +19,7 @@ export const projects = [
   },
   {
     file: "arka-barbershop.php",
-    color: "orange",
+    color: "yellow",
     title: "ARKA Barbershop Booking",
     desc: "Company profile website for a barbershop with online booking, live slot availability, booking codes, and an admin panel to approve or reject appointments.",
     tags: ["PHP", "MySQL"],
