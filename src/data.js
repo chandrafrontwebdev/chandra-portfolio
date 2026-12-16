@@ -9,6 +9,15 @@ export const projects = [
     live: "https://kakapstore.rf.gd"
   },
   {
+    file: "kopi-senja-pos.php",
+    color: "green",
+    title: "Kopi Senja POS",
+    desc: "Point-of-sale system for small cafes and shops — cashier with cart and printable receipts, stock that drops on every sale, daily sales dashboard, employee clock in/out with monthly recap, and Excel-ready report export. Owner and cashier roles.",
+    tags: ["PHP", "MySQL", "Bootstrap"],
+    link: "https://github.com/chandrafrontwebdev/umkm-pos-system",
+    live: "https://kopisenjapos.rf.gd"
+  },
+  {
     file: "school-inventory-db.sql",
     color: "yellow",
     title: "School Inventory Database",
