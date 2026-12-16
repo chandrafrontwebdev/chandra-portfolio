@@ -22,7 +22,8 @@ export const projects = [
     title: "Awas Scam",
     desc: "Scam message scanner for the browser. Drop a screenshot, OCR reads the text, and a stack-based scoring system flags fraud patterns. Made because too many people around me kept getting those messages.",
     tags: ["JavaScript", "Tesseract.js"],
-    link: "https://github.com/chandrafrontwebdev/awas-scam"
+    link: "https://github.com/chandrafrontwebdev/awas-scam",
+    live: "https://awasscam.my.id"
   },
   {
     file: "wedding-nailong.tsx",
@@ -30,7 +31,8 @@ export const projects = [
     title: "Wedding Invitation Site",
     desc: "Digital wedding invitation with a Nailong theme — countdown, gallery, RSVP. Built with Next.js and TypeScript, because a plain PDF invite is boring.",
     tags: ["Next.js", "TypeScript", "React"],
-    link: "https://github.com/chandrafrontwebdev/wedding-nailong"
+    link: "https://github.com/chandrafrontwebdev/wedding-nailong",
+    live: "https://wedding-nailong.vercel.app"
   },
   {
     file: "discord-afk-cloud.py",
@@ -46,7 +48,8 @@ export const projects = [
     title: "Short-Form Clips",
     desc: "11 clips live on TikTok from brand campaigns — hooks in the first 3 seconds, clean subtitles, looping endings. Podcast, gaming, product promo, you name it.",
     tags: ["TikTok", "Reels", "Shorts"],
-    link: null
+    link: null,
+    live: "https://www.tiktok.com/@wonderingfornothing"
   }
 ];
 
