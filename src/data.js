@@ -1,9 +1,9 @@
 export const projects = [
   {
-    file: "kakap-store.php",
-    color: "blue",
-    title: "Kakap Store",
-    desc: "E-commerce website for a clothing store — product catalog, cart, checkout, and order management with an admin panel for products and orders.",
+    file: "kakapstore.php",
+    color: "cyan",
+    title: "KakapStore",
+    desc: "Game top-up website with multi-role login, admin panel, and unit-based stock that drops automatically on Payment verification handled by admin. My most complete PHP project.",
     tags: ["PHP", "MySQL", "Bootstrap"],
     link: "https://github.com/chandrafrontwebdev/kakap-store",
     live: "https://kakapstore.rf.gd"
@@ -38,7 +38,7 @@ export const projects = [
     file: "awas-scam.js",
     color: "pink",
     title: "Awas Scam",
-    desc: "Scam message scanner for the browser. Drop a screenshot, OCR reads the text, and a stack-based parser flags risky patterns with a verdict.",
+    desc: "Scam message scanner. Paste a suspicious WhatsApp/SMS text (or drop a screenshot for OCR) and get a rule-based risk score with matched patterns.",
     tags: ["JavaScript", "Tesseract.js"],
     link: "https://github.com/chandrafrontwebdev/awas-scam",
     live: "https://awasscam.my.id"
@@ -90,4 +90,18 @@ export const services = [
     title: "Clip editing",
     desc: "Long streams and videos turned into 15–60s vertical clips with a strong hook, readable subtitles and clean cuts."
   }
+];
+
+export const skills = [
+  { name: "PHP", bg: "#3b82f6" },
+  { name: "MySQL", bg: "#06b6d4" },
+  { name: "JavaScript", bg: "#facc15" },
+  { name: "React", bg: "#38bdf8" },
+  { name: "Next.js", bg: "#111" },
+  { name: "TypeScript", bg: "#2563eb" },
+  { name: "Bootstrap", bg: "#8b5cf6" },
+  { name: "Python", bg: "#16a34a" },
+  { name: "Docker", bg: "#0ea5e9" },
+  { name: "Git / GitHub", bg: "#f97316" },
+  { name: "Video editing", bg: "#ec4899" }
 ];
