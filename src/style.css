@@ -207,6 +207,7 @@ h2 { font-size: clamp(30px, 4.5vw, 42px); margin-bottom: 34px; letter-spacing: -
   border-bottom: 3px solid var(--yellow);
 }
 .repo:hover { background: var(--yellow); color: var(--ink); }
+.repo + .repo { margin-left: 16px; }
 
 .service {
   border: 3px solid var(--ink);

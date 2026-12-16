@@ -5,7 +5,8 @@ export const projects = [
     title: "KakapStore",
     desc: "Game top-up website with multi-role login, admin panel, and unit-based stock that drops automatically on every successful purchase. Payment verification handled by admin. My biggest build so far.",
     tags: ["PHP", "MySQL", "Bootstrap"],
-    link: null
+    link: "https://github.com/chandrafrontwebdev/kakapstore",
+    live: "https://kakapstore.rf.gd"
   },
   {
     file: "school-inventory-db.sql",
