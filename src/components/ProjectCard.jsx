@@ -13,6 +13,11 @@ export default function ProjectCard({ project }) {
             <li key={tag}>{tag}</li>
           ))}
         </ul>
+        {project.live && (
+          <a className="repo" href={project.live} target="_blank" rel="noreferrer">
+            view live ↗
+          </a>
+        )}
         {project.link && (
           <a className="repo" href={project.link} target="_blank" rel="noreferrer">
             view repo ↗
