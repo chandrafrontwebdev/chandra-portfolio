@@ -3,16 +3,16 @@ export const projects = [
     file: "kakapstore.php",
     color: "cyan",
     title: "KakapStore",
-    desc: "Game top-up website with multi-role login, admin panel, and unit-based stock that drops automatically on Payment verification handled by admin. My most complete PHP project.",
+    desc: "Game top-up website with multi-role login, admin panel, and unit-based stock that drops automatically on every successful purchase. Payment verification handled by admin. My biggest build so far.",
     tags: ["PHP", "MySQL", "Bootstrap"],
-    link: "https://github.com/chandrafrontwebdev/kakap-store",
+    link: "https://github.com/chandrafrontwebdev/kakapstore",
     live: "https://kakapstore.rf.gd"
   },
   {
     file: "kopi-senja-pos.php",
     color: "green",
     title: "Kopi Senja POS",
-    desc: "Point-of-sale system for small cafes and shops — cashier with cart and printable receipts, stock in/out tracking, and employee attendance with daily reports.",
+    desc: "Point-of-sale system for small cafes and shops – cashier with cart and printable receipts, stock that drops on every sale, daily sales dashboard, employee clock in/out with monthly recap, and Excel-ready report export. Owner and cashier roles.",
     tags: ["PHP", "MySQL", "Bootstrap"],
     link: "https://github.com/chandrafrontwebdev/umkm-pos-system",
     live: "https://kopisenjapos.rf.gd"
@@ -30,7 +30,7 @@ export const projects = [
     file: "school-inventory-db.sql",
     color: "yellow",
     title: "School Inventory Database",
-    desc: "Normalized MySQL schema (1NF–3NF) for school room inventory — items, rooms, supervisors, condition tracking, and reporting queries.",
+    desc: "Normalized MySQL schema (1NF–3NF) for school room inventory – items, rooms, supervisors, condition tracking, transfer history, plus report queries ready to run.",
     tags: ["MySQL", "DB Design"],
     link: "https://github.com/chandrafrontwebdev/school-inventory-db"
   },
@@ -38,7 +38,7 @@ export const projects = [
     file: "awas-scam.js",
     color: "pink",
     title: "Awas Scam",
-    desc: "Scam message scanner. Paste a suspicious WhatsApp/SMS text (or drop a screenshot for OCR) and get a rule-based risk score with matched patterns.",
+    desc: "Scam message scanner for the browser. Drop a screenshot, OCR reads the text, and a stack-based scoring system flags fraud patterns. Made because too many people around me kept getting those messages.",
     tags: ["JavaScript", "Tesseract.js"],
     link: "https://github.com/chandrafrontwebdev/awas-scam",
     live: "https://awasscam.my.id"
@@ -47,7 +47,7 @@ export const projects = [
     file: "wedding-nailong.tsx",
     color: "purple",
     title: "Wedding Invitation Site",
-    desc: "Digital wedding invitation with a Nailong theme — countdown, gallery, RSVP. Built with Next.js and TypeScript.",
+    desc: "Digital wedding invitation with a Nailong theme – countdown, gallery, RSVP. Built with Next.js and TypeScript, because a plain PDF invite is boring.",
     tags: ["Next.js", "TypeScript", "React"],
     link: "https://github.com/chandrafrontwebdev/wedding-nailong",
     live: "https://wedding-nailong.vercel.app"
@@ -64,7 +64,7 @@ export const projects = [
     file: "clips.mp4",
     color: "dark",
     title: "Short-Form Clips",
-    desc: "11 clips live on TikTok from brand campaigns — hooks in the first 3 seconds, clean subtitles, tight pacing.",
+    desc: "11 clips live on TikTok from brand campaigns – hooks in the first 3 seconds, clean subtitles, tight pacing.",
     tags: ["TikTok", "Reels", "Shorts"],
     link: null,
     live: "https://www.tiktok.com/@wonderingfornothing"
@@ -93,15 +93,15 @@ export const services = [
 ];
 
 export const skills = [
-  { name: "PHP", bg: "#3b82f6" },
-  { name: "MySQL", bg: "#06b6d4" },
-  { name: "JavaScript", bg: "#facc15" },
-  { name: "React", bg: "#38bdf8" },
-  { name: "Next.js", bg: "#111" },
-  { name: "TypeScript", bg: "#2563eb" },
-  { name: "Bootstrap", bg: "#8b5cf6" },
-  { name: "Python", bg: "#16a34a" },
-  { name: "Docker", bg: "#0ea5e9" },
-  { name: "Git / GitHub", bg: "#f97316" },
-  { name: "Video editing", bg: "#ec4899" }
+  "PHP",
+  "MySQL",
+  "JavaScript",
+  "React",
+  "Next.js",
+  "TypeScript",
+  "Bootstrap",
+  "Python",
+  "Docker",
+  "Git / GitHub",
+  "Video editing"
 ];
