@@ -27,6 +27,15 @@ export const projects = [
     live: "https://arkabarbershop.rf.gd"
   },
   {
+    file: "excel2mysql.php",
+    color: "green",
+    title: "Excel to MySQL Importer",
+    desc: "Spreadsheet-to-database import tool: upload CSV/XLSX, preview, map columns, catch duplicates with skip or update mode, and get a row-by-row import report. Plain PHP, no framework, hand-written XLSX reader.",
+    tags: ["PHP", "MySQL", "CSV/XLSX"],
+    link: "https://github.com/chandrafrontwebdev/excel-to-mysql",
+    live: "https://excel2mysql.rf.gd"
+  },
+  {
     file: "school-inventory-db.sql",
     color: "yellow",
     title: "School Inventory Database",
