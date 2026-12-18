@@ -36,6 +36,15 @@ export const projects = [
     live: "https://excel2mysql.rf.gd"
   },
   {
+    file: "skorlive.jsx",
+    color: "green",
+    title: "SkorLive — Live Score",
+    desc: "AiScore-style football live-score app with real data: 8 leagues from ESPN's public API, live minute ticker with goal flash, match detail with stats and lineups, real standings with zones. React + Vite.",
+    tags: ["React", "Vite", "Sports API"],
+    link: "https://github.com/chandrafrontwebdev/live-score-demo",
+    live: "https://live-score-demo-chi.vercel.app"
+  },
+  {
     file: "school-inventory-db.sql",
     color: "yellow",
     title: "School Inventory Database",
