@@ -18,15 +18,6 @@ export const projects = [
     live: "https://kopisenjapos.rf.gd"
   },
   {
-    file: "arka-barbershop.php",
-    color: "yellow",
-    title: "ARKA Barbershop Booking",
-    desc: "Company profile website for a barbershop with online booking, live slot availability, booking codes, and an admin panel to approve or reject appointments.",
-    tags: ["PHP", "MySQL"],
-    link: "https://github.com/chandrafrontwebdev/company-profile-booking",
-    live: "https://arkabarbershop.rf.gd"
-  },
-  {
     file: "excel2mysql.php",
     color: "green",
     title: "Excel to MySQL Importer",
@@ -39,50 +30,16 @@ export const projects = [
     file: "skorlive.jsx",
     color: "green",
     title: "SkorLive — Live Score",
-    desc: "AiScore-style football live-score app with real data: 8 leagues from ESPN's public API, live minute ticker with goal flash, match detail with stats and lineups, real standings with zones. React + Vite.",
+    desc: "Football live-score app with real data: 8 leagues from ESPN's public API, live minute ticker with goal flash, match detail with stats and lineups, real standings with zones. React + Vite.",
     tags: ["React", "Vite", "Sports API"],
     link: "https://github.com/chandrafrontwebdev/live-score-demo",
     live: "https://live-score-demo-chi.vercel.app"
   },
   {
-    file: "school-inventory-db.sql",
-    color: "yellow",
-    title: "School Inventory Database",
-    desc: "Normalized MySQL schema (1NF–3NF) for school room inventory – items, rooms, supervisors, condition tracking, transfer history, plus report queries ready to run.",
-    tags: ["MySQL", "DB Design"],
-    link: "https://github.com/chandrafrontwebdev/school-inventory-db"
-  },
-  {
-    file: "awas-scam.js",
-    color: "pink",
-    title: "Awas Scam",
-    desc: "Scam message scanner for the browser. Drop a screenshot, OCR reads the text, and a stack-based scoring system flags fraud patterns. Made because too many people around me kept getting those messages.",
-    tags: ["JavaScript", "Tesseract.js"],
-    link: "https://github.com/chandrafrontwebdev/awas-scam",
-    live: "https://awasscam.my.id"
-  },
-  {
-    file: "wedding-nailong.tsx",
-    color: "purple",
-    title: "Wedding Invitation Site",
-    desc: "Digital wedding invitation with a Nailong theme – countdown, gallery, RSVP. Built with Next.js and TypeScript, because a plain PDF invite is boring.",
-    tags: ["Next.js", "TypeScript", "React"],
-    link: "https://github.com/chandrafrontwebdev/wedding-nailong",
-    live: "https://wedding-nailong.vercel.app"
-  },
-  {
-    file: "discord-afk-cloud.py",
-    color: "green",
-    title: "Discord AFK Bot",
-    desc: "Tiny Python bot that keeps an account present in voice channels, packaged in Docker so it runs anywhere.",
-    tags: ["Python", "Docker"],
-    link: "https://github.com/chandrafrontwebdev/discord-afk-cloud"
-  },
-  {
     file: "clips.mp4",
     color: "dark",
     title: "Short-Form Clips",
-    desc: "11 clips live on TikTok from brand campaigns – hooks in the first 3 seconds, clean subtitles, tight pacing.",
+    desc: "14 clips live on TikTok from brand campaigns – hooks in the first 3 seconds, clean subtitles, tight pacing.",
     tags: ["TikTok", "Reels", "Shorts"],
     link: null,
     live: "https://www.tiktok.com/@wonderingfornothing"
